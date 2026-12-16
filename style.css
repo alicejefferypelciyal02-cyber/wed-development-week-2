@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf0ff;
+    text-align: center;
+    margin: 0;
+    padding: 50px;
+}
+
+.container {
+    background-color: white;
+    padding: 40px;
+    margin: 50px auto;
+    width: 60%;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+h1 {
+    color: #273c75;
+}
+
+#clock {
+    font-size: 50px;
+    color: #e84118;
+    margin: 20px;
+}
+
+h2 {
+    color: #273c75;
+}
+
+#countdown {
+    font-size: 25px;
+    color: green;
+}
